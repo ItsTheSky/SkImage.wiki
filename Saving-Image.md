@@ -19,4 +19,5 @@ command image:
         save image {_image} to file "plugins/image.png"
 ```
 And by doing `/image` in the console or in the game, the image will be created is:
+
 ![Example Image](https://media.discordapp.net/attachments/693461871843606528/796398679610490900/image.png)
